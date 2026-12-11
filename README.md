@@ -58,8 +58,8 @@ https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
 ## 7. Project Status
 
 - [x] Repository setup
-- [ ] Data understanding
-- [ ] Data cleaning
+- [x] Data understanding
+- [x] Data cleaning
 - [ ] SQL analysis
 - [ ] EDA
 - [ ] Statistical analysis

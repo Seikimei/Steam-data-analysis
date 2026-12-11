@@ -1,0 +1,47 @@
+column,dtype,missing_count,missing_percentage,unique_values
+AppID,int64,0,0.0,154221
+Name,str,3,0.0019452603731009396,152613
+Release date,str,0,0.0,5415
+Estimated owners,str,0,0.0,15
+Peak CCU,int64,0,0.0,1121
+Required age,int64,0,0.0,16
+Price,float64,0,0.0,1166
+Discount,float64,3075,1.993891882428463,88
+DLC count,int64,0,0.0,118
+About the game,str,8552,5.545288903586411,144986
+Supported languages,str,0,0.0,26084
+Full audio languages,str,0,0.0,4599
+Reviews,str,141387,91.67817612387418,12624
+Header image,str,85,0.055115710571193285,154033
+Website,str,95597,61.98701862911017,46950
+Support url,str,88790,57.57322284254413,43484
+Support email,str,25699,16.663748776107017,79146
+Windows,bool,0,0.0,2
+Mac,bool,0,0.0,2
+Linux,bool,0,0.0,2
+Metacritic score,int64,0,0.0,73
+Metacritic url,str,149930,97.21762924634129,4194
+User score,int64,0,0.0,90
+Positive,int64,0,0.0,5520
+Negative,int64,0,0.0,2716
+Score rank,float64,151461,98.21036045674714,53
+Achievements,int64,0,0.0,451
+Recommendations,int64,0,0.0,5410
+Notes,str,124810,80.92931572224276,24614
+Average playtime forever,int64,0,0.0,3044
+Average playtime two weeks,int64,0,0.0,983
+Median playtime forever,int64,0,0.0,2502
+Median playtime two weeks,int64,0,0.0,995
+Developers,str,8466,5.489524772890851,91801
+Publishers,str,8952,5.804656953333204,82525
+Categories,str,8977,5.820867456442378,23830
+Genres,str,8438,5.471369009408576,3077
+Tags,str,70544,45.74214925334423,77521
+Screenshots,str,6039,3.915809131052191,148079
+Movies,str,144670,93.80693939217097,9547
+Initial price,float64,143755,93.2136349783752,127
+Discount percent,float64,143755,93.2136349783752,63
+Content descriptors,str,152060,98.59876411124296,11
+Last updated,str,143755,93.2136349783752,10466
+Uses AI,object,352,0.2282438837771769,2
+AI disclosure,str,132755,86.0810136103384,18430

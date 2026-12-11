@@ -1,0 +1,47 @@
+Field,Type,Cleaned_type,Discription,Data_role,Include_in_analysis
+AppID,int64,Int64,Steam Application ID,Identifier,"1, 2, 3, 4, 5"
+Name,str,string,Game's name,Categorical,For checking
+Release date,str,datetime64[ns],The day game was published into steam,Datetime,5
+Estimated owners,str,string,Estimated number of owners of the game,Range,"2, 3, 4"
+Peak CCU,int64,Int64,The highest number of concurrent active users at any given time,Numerical,"2, 3, 4"
+Required age,int64,Int64,Minimum age requirement specified for the game.,Numerical,
+Price,float64,Float64,Game's price,Numerical,"2, 4"
+Discount,float64,Float64,Game's discount,Numerical,2
+DLC count,int64,Int64,Number of DLC,Numerical,
+About the game,str,string,Discription of the game,Text,
+Supported languages,str,string,Text supported languages,Multi-valued text,
+Full audio languages,str,string,Audio supported languages,Multi-valued text,
+Reviews,str,string,Top review of the game,Text,
+Header image,str,string,Game's header image link,URL,
+Website,str,string,Game's website link,URL,
+Support url,str,string,Game's support link,URL,
+Support email,str,string,Game's support email,Contact,
+Windows,bool,boolean,Window compatibility,Boolean,
+Mac,bool,boolean,Mac compatibility,Boolean,
+Linux,bool,boolean,Linux compatibility,Boolean,
+Metacritic score,int64,Int64,Professional critic reviews,Numerical,
+Metacritic url,str,string,Metacritic webpage link,URL,
+User score,int64,Int64,User critic score,Numerical,
+Positive,int64,Int64,Number of positive review,Numerical,"2, 3, 4"
+Negative,int64,Int64,Number of negative review,Numerical,"2, 3, 4"
+Score rank,float64,Float64,Steam rank rating score,Numerical,
+Achievements,int64,Int64,Number of achievements,Numerical,
+Recommendations,int64,Int64,Number of user recommendations for the game.,Numerical,3
+Notes,str,string,Short note for the game,Text,
+Average playtime forever,int64,Int64,Average playtime of all time,Numerical,
+Average playtime two weeks,int64,Int64,Average playtime in 2 weeks,Numerical,
+Median playtime forever,int64,Int64,Median playtime of all time,Numerical,
+Median playtime two weeks,int64,Int64,Median playtime in 2 weeks,Numerical,
+Developers,str,string,Developers' name,Multi-valued categorical,
+Publishers,str,string,Publishers' name,Multi-valued categorical,
+Categories,str,string,Features and supported categories associated with the game.,Multi-valued categorical,1
+Genres,str,string,Game genres as categorized by Steam,Multi-valued categorical,1
+Tags,str,string,Game genres as categorized by player,Multi-valued categorical,
+Screenshots,str,string,Screenshot image URLs associated with the game.,Multi-valued URL,
+Movies,str,string,Movie or trailer URLs associated with the game.,Multi-valued URL,
+Initial price,float64,Float64,Game's initial price,Numerical,
+Discount percent,float64,Float64,Game's discount percent,Numerical,
+Content descriptors,str,string,Content descriptors indicating potentially sensitive content in the game.,Multi-valued categorical,
+Last updated,str,datetime64[ns],Data's last update time,Datetime,
+Uses AI,object,boolean,Whether the games use AI or not,Boolean,
+AI disclosure,str,string,Game's AI disclosure,Text,
