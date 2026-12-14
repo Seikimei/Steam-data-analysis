@@ -1,0 +1,34 @@
+﻿genre_id,genre_name,game_count,percentage,genre_share
+16,Indie,103665,71.11,24.66
+7,Casual,65861,45.18,15.66
+3,Action,56396,38.69,13.41
+4,Adventure,54712,37.53,13.01
+25,Simulation,32948,22.6,7.84
+28,Strategy,30225,20.73,7.19
+21,RPG,26323,18.06,6.26
+13,Free To Play,15682,10.76,3.73
+10,Early Access,15648,10.73,3.72
+27,Sports,5963,4.09,1.42
+22,Racing,4856,3.33,1.15
+17,Massively Multiplayer,3129,2.15,0.74
+30,Utilities,1135,0.78,0.27
+8,Design & Illustration,600,0.41,0.14
+5,Animation & Modeling,499,0.34,0.12
+11,Education,470,0.32,0.11
+32,Violent,413,0.28,0.1
+31,Video Production,347,0.24,0.08
+14,Game Development,331,0.23,0.08
+15,Gore,257,0.18,0.06
+6,Audio Production,234,0.16,0.06
+26,Software Training,227,0.16,0.05
+20,Photo Editing,189,0.13,0.04
+33,Web Publishing,114,0.08,0.03
+19,Nudity,94,0.06,0.02
+23,Sexual Content,88,0.06,0.02
+2,Accounting,32,0.02,0.01
+18,Movie,2,0.0,0.0
+1,360 Video,1,0.0,0.0
+12,Episodic,1,0.0,0.0
+9,Documentary,1,0.0,0.0
+24,Short,1,0.0,0.0
+29,Tutorial,1,0.0,0.0

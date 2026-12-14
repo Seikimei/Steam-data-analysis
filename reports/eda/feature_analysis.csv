@@ -1,0 +1,9 @@
+﻿feature_combination,game_count,avg_owners,median_owners
+Multi-player only,2205,718795.918367347,10000.0
+Single-player + Multi-player,2693,429743.7801708132,10000.0
+Multi-player + Family Sharing,3672,168549.83660130718,10000.0
+All three features,18010,156876.17990005552,10000.0
+Family Sharing only,212,58608.49056603773,10000.0
+Single-player + Family Sharing,105484,38922.82241856585,10000.0
+Single-player only,11930,33903.185247275775,0.0
+None of the three,10012,10109.868158210147,0.0

@@ -10,11 +10,12 @@ popularity metrics, and release trends.
 
 ## 2. Business Questions
 
-1. Which game genres are most common on Steam?
-2. How does game pricing relate to popularity and user reception?
-3. Is user reception associated with game popularity?
-4. How do free and paid games differ?
-5. How has the number of game releases changed over time?
+1. Which game genres are the most common on Steam, and which genres generate the highest estimated revenue?
+2. How are game prices and discount levels associated with user reception?
+3. Is there an association between game prices, Metacritic scores, and user reception?
+4. Is the number of achievements associated with player engagement and user reception?
+5. How are multiplayer, single-player, and family sharing features associated with the estimated number of game owners on Steam?
+6. How has the number of games released on Steam changed over time?
 
 ## 3. Dataset
 

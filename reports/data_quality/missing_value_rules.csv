@@ -1,0 +1,11 @@
+Column,Missing treatment,Justification
+name,Remove rows,Can't identify game
+genres,Keep NaN,No genre data recorded
+categories,Keep NaN,No category data recorded
+discount,Replace with 0 ,No discount recorded
+positive,Keep NaN,Avoid assuming that a lack of reviews means anything.
+negative,Keep NaN,Avoid assuming that a lack of reviews means anything.
+price,No missing,Check for valid price
+estimated_owners,No missing,Keep
+recommendations,No missing,Keep
+release_date,No missing,Datetime type check
