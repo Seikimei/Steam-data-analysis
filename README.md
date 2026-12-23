@@ -22,7 +22,7 @@ popularity metrics, and release trends.
 - Source: Kaggle - FronkonGames Steam Games Dataset
 - File: games.csv
 - Unit of analysis: One Steam game
-- Primary identifier: appID (to be validated)
+- Primary identifier: appID
 
 Dataset:
 https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
@@ -32,7 +32,7 @@ https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
 - Python
 - Pandas
 - NumPy
-- SQL
+- SQL - Postgre Sql
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
@@ -61,7 +61,7 @@ https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
 - [x] Repository setup
 - [x] Data understanding
 - [x] Data cleaning
-- [ ] SQL analysis
-- [ ] EDA
-- [ ] Statistical analysis
+- [x] SQL analysis
+- [x] EDA
+- [x] Statistical analysis
 - [ ] Final report
