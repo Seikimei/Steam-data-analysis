@@ -2,52 +2,21 @@
 
 ## 1. Project Overview
 
-This project explores the Steam gaming market to understand
-the factors associated with game popularity and user reception.
+The Steam Games Data Analysis project explores the Steam gaming market using a dataset containing information about games available on the platform.
 
-The analysis focuses on game pricing, genres, user reviews,
-popularity metrics, and release trends.
+The primary objective is to examine game characteristics and identify patterns in pricing, user reception, popularity, and release trends. Through data analysis, this project aims to better understand how different game attributes relate to their performance and reception on Steam.
 
-## 2. Business Questions
-
-1. Which game genres are the most common on Steam, and which genres generate the highest estimated revenue?
-2. How are game prices and discount levels associated with user reception?
-3. Is there an association between game prices, Metacritic scores, and user reception?
-4. Is the number of achievements associated with player engagement and user reception?
-5. How are multiplayer, single-player, and family sharing features associated with the estimated number of game owners on Steam?
-6. How has the number of games released on Steam changed over time?
-
-## 3. Dataset
+## 2. Dataset
 
 - Source: Kaggle - FronkonGames Steam Games Dataset
 - File: games.csv
 - Unit of analysis: One Steam game
-- Primary identifier: appID
+- Primary identifier: app_id
 
 Dataset:
 https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
 
-## 4. Tools & Technologies
-
-- Python
-- Pandas
-- NumPy
-- SQL - Postgre Sql
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
-
-## 5. Project Workflow
-
-1. Data Understanding
-2. Data Cleaning & Preparation
-3. SQL Data Analysis
-4. Exploratory Data Analysis
-5. Statistical Analysis
-6. Data Visualization
-7. Business Insights & Recommendations
-
-## 6. Repository Structure
+## 3. Repository Structure
 
 - data/: Raw and processed datasets
 - notebooks/: Analysis notebooks
@@ -55,13 +24,3 @@ https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
 - sql/: SQL queries
 - reports/: Final report
 - figures/: Visualizations
-
-## 7. Project Status
-
-- [x] Repository setup
-- [x] Data understanding
-- [x] Data cleaning
-- [x] SQL analysis
-- [x] EDA
-- [x] Statistical analysis
-- [ ] Final report
